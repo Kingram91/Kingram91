@@ -18,7 +18,7 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 I build cross-platform apps and backend services on **.NET** and **C#**.
+- 🔭 I build cross-platform apps and backend services on **.NET**.
 - 📱 Leading **Xamarin → .NET MAUI** migrations.
 - 🌐 Designing and shipping **ASP.NET Core** APIs.
 - ⚙️ Automating builds and releases with **Azure DevOps** CI/CD pipelines.
