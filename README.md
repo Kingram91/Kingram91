@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://github.com/Kingram91">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=600&lines=.NET+%2F+C%23+Software+Engineer;Xamarin+%E2%86%92+.NET+MAUI+migration;ASP.NET+Core+APIs+%26+Azure+DevOps+CI%2FCD;Dual+Stick+Lab+controller+upgrades" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=600&lines=.NET+%2F+C%23+Software+Engineer;Azure+Cloud+Specialist;Xamarin+%E2%86%92+.NET+MAUI+migration;ASP.NET+Core+APIs+%26+Azure+DevOps+CI%2FCD;Dual+Stick+Lab+controller+upgrades" alt="Typing SVG" />
   </a>
 </p>
 
